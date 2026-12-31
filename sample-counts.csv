@@ -1,0 +1,22 @@
+source,time,count
+firewall-events,2026-12-30 20:00:00,1210
+firewall-events,2026-12-30 21:00:00,1180
+firewall-events,2026-12-30 22:00:00,1240
+firewall-events,2026-12-30 23:00:00,1195
+firewall-events,2026-12-31 00:00:00,1202
+firewall-events,2026-12-31 01:00:00,1225
+firewall-events,2026-12-31 02:00:00,1198
+firewall-events,2026-12-31 03:00:00,1211
+okta-signins,2026-12-30 20:00:00,410
+okta-signins,2026-12-30 21:00:00,388
+okta-signins,2026-12-30 22:00:00,402
+okta-signins,2026-12-30 23:00:00,395
+okta-signins,2026-12-31 00:00:00,371
+dns-queries,2026-12-30 20:00:00,1450
+dns-queries,2026-12-30 21:00:00,1502
+dns-queries,2026-12-30 22:00:00,1421
+dns-queries,2026-12-30 23:00:00,1468
+dns-queries,2026-12-31 00:00:00,1440
+dns-queries,2026-12-31 01:00:00,1459
+dns-queries,2026-12-31 02:00:00,1433
+dns-queries,2026-12-31 03:00:00,320
